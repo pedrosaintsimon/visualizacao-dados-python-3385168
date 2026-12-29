@@ -1,3 +1,16 @@
+# Data Visualization with Python — Course Materials
+
+This repository contains exercise files from the LinkedIn Learning course **Visualização de Dados com Python** (Data Visualization with Python), taught by [Ana Cecília Vieira Silva](https://www.linkedin.com/learning/instructors/ana-cecilia-vieira).
+
+It is a learning resource, not an independently developed portfolio project. The course covers Matplotlib, Seaborn, Python in Excel, and practical chart types such as bar charts, line charts, histograms, heatmaps, scatter plots and box plots.
+
+- [Original course](https://www.linkedin.com/learning/visualizacao-de-dados-com-python)
+- [License](LICENSE) and [copyright notice](NOTICE)
+
+The original Portuguese README is preserved below for attribution and reference.
+
+---
+
 # Visualização de Dados com Python
 
 Este é o repositório do curso `Visualização de Dados com Python`. Você pode acessar o conteúdo completo no [LinkedIn Learning][lil-course-url]. 
